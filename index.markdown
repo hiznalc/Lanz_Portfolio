@@ -5,27 +5,14 @@ title: Home
 
 # Lanz Miguel M. Cabrera
 
-### Undergraduate IT Student | Web Developer
+**IT Support · IT Operations · Application Support**
 
-Welcome to my professional portfolio. I specialize in building modern web applications using HTML, CSS, JavaScript, and PHP.
+I’m a BS Information Technology graduate from Cavite State University – CCAT Campus. My projects include an intern time-tracking workflow, a team-built health information system, and a browser-based résumé builder.
 
-## Featured Project
+## Selected projects
 
-### 🏥 Comprehensive Health Information System
-**Client:** Rural Health Unit (RHU) Kawit
+- **[Intern DTR Automation]({{ '/projects/' | relative_url }}#intern-dtr-automation)** — Google Forms and Sheets workflow for tracking attendance and required internship hours.
+- **[Kawit Rural Health Unit Capstone]({{ '/projects/' | relative_url }}#kawit-rural-health-unit-capstone)** — PHP and MySQL team project for patient and clinic workflows.
+- **[iwantresume]({{ '/projects/' | relative_url }}#iwantresume)** — React résumé builder with a live preview and PDF export.
 
-A health information system designed to streamline patient data management and improve healthcare delivery.
-
-[View Project Details](/projects/) | [Learn More About Me](/about/)
-
-## Quick Links
-
-- [📋 About Me](/about/) - My background and skills
-- [💼 Projects](/projects/) - My portfolio projects
-- [📧 Contact](mailto:lanzcab12@gmail.com) - Get in touch
-
----
-
-*Currently studying at Cavite State University - CCAT Rosario Campus*
-
-*Open to internships and junior developer positions!*
+[About me]({{ '/about/' | relative_url }}) · [LinkedIn](https://www.linkedin.com/in/lanz-miguel-cabrera-1279a1432/) · [Email](mailto:lanzcab12@gmail.com)
