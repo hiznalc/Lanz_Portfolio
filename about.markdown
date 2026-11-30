@@ -4,48 +4,14 @@ title: About
 permalink: /about/
 ---
 
-<div class="profile-container">
-  <div class="profile-image">
-    <img src="/assets/images/profile.jpg" alt="Lanz Miguel M. Cabrera">
-  </div>
-  
-  <div class="profile-content">
-    # About Lanz Miguel M. Cabrera
+I’m Lanz Miguel M. Cabrera, a BS Information Technology graduate of Cavite State University – CCAT Campus. I’m looking for entry-level IT Support, IT Operations, and Application Support roles.
 
-    Welcome to my portfolio! I am an undergraduate Information Technology student passionate about building modern web applications and solving real-world problems through technology.
+During my technical support internship at Incub8, I helped with operations support and worked on automating intern attendance tracking.
 
-    ## Education
+## Technical skills
 
-    **Bachelor of Science in Information Technology**  
-    Cavite State University - CCAT Rosario Campus
+- **IT support and operations** — Basic hardware and software troubleshooting, Linux command-line fundamentals, and workflow documentation.
+- **Automation** — Google Forms, Google Sheets, and spreadsheet formulas.
+- **Web and databases** — HTML, CSS, JavaScript, PHP, MySQL, React, and GitHub.
 
-    ## Technical Skills
-
-    ### Programming Languages
-
-    - **HTML** - Structuring web content
-    - **CSS** - Styling and layouts
-    - **JavaScript** - Interactive functionality
-    - **PHP** - Server-side development
-
-    ### Other Skills
-
-    - Web Development
-    - Database Management
-    - Problem Solving
-    - Team Collaboration
-
-    ## What I Do
-
-    I focus on creating clean, efficient, and user-friendly web applications. My goal is to leverage technology to improve processes and make a positive impact.
-
-    ## Contact
-
-    - **Email:** lanzcab12@gmail.com
-    - **GitHub:** [@hiznalc](https://github.com/hiznalc)
-
-    ---
-
-    *Always open to new opportunities and collaborations!*
-  </div>
-</div>
+[See my projects]({{ '/projects/' | relative_url }}) · [LinkedIn](https://www.linkedin.com/in/lanz-miguel-cabrera-1279a1432/) · [Email](mailto:lanzcab12@gmail.com)

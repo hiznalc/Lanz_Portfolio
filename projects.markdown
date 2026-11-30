@@ -4,34 +4,23 @@ title: Projects
 permalink: /projects/
 ---
 
-# Projects
+## Intern DTR Automation
 
-Here are some of the projects I have worked on:
+During my technical support internship at Incub8, I worked on a time-tracking workflow that used Google Forms to collect daily time logs and Google Sheets to consolidate the entries. Spreadsheet formulas tracked logged hours against the internship requirement, and a mobile guide explained how interns could submit their logs.
 
-## Comprehensive Health Information System
+**Tools:** Google Forms, Google Sheets, spreadsheet formulas.
 
-**Client:** Rural Health Unit (RHU) Kawit
+## Kawit Rural Health Unit Capstone
 
-A comprehensive health information system designed to streamline patient data management and improve healthcare delivery for the local community.
+Our team developed a web-based health information management system for Kawit Rural Health Unit. It brought patient registration, appointments, queue management, medicine inventory, and reporting into a shared system with role-based access. The team used functional testing and user acceptance testing to check workflows across user roles.
 
-### Features
+**Tools:** PHP, MySQL, JavaScript, Bootstrap.  
+**Project type:** BSIT team capstone.
 
-- Patient records management
-- Health data tracking
-- Report generation
-- User-friendly interface for health workers
+## iwantresume
 
-### Technologies Used
+A React résumé builder that lets users complete a form, preview a résumé, and export a selectable-text A4 PDF. It includes ATS-oriented and regular layouts. The repository documents local setup and tests for PDF generation and form validation. Optional AI suggestions require a Node.js server and an Ollama API key.
 
-- HTML & CSS
-- JavaScript
-- PHP
-- MySQL Database
+**Tools:** React, Node.js, pdf-lib.
 
-### Impact
-
-This system helps RHU Kawit efficiently manage patient information and deliver better healthcare services to the community.
-
----
-
-*More projects coming soon!*
+[View source code and setup instructions](https://github.com/hiznalc/iwantresume)
